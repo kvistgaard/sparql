@@ -1,7 +1,6 @@
 - All important points from the [training course](https://www.strategicstructures.com/?page_id=2444), collected for quick reference. See also [[Tutorial]]s.
 - ### SPARQL Interactions
   id:: 626e4952-02cc-4c88-8565-139a93e6a98a
-  collapsed:: true
 	- ![SPARQLinteractions.svg](../assets/SPARQLinteractions_1643113721643_0.svg){:height 304, :width 746}
 	- See [[SPARQL Tools]]
 	- See [[Querying with curl]]
@@ -226,7 +225,6 @@
 		  ```
 		- [Property paths from the SPARQL 1.1 spec](https://www.w3.org/TR/sparql11-query/#propertypaths)
 	- [[Example]]
-	  collapsed:: true
 		- ```sparql
 		  SELECT (COUNT (DISTINCT ?child) AS ?Number_of_children)
 		  

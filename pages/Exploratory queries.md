@@ -25,7 +25,7 @@
 	  #Query
 - All triples
 	- Asking for all triples makes sense when you know that the dataset is small.
-	- Most triple stores will give all accessible data with `SELECT * {?s ?p ?o}` but some my give only the triples in the default graph so it's better to ask explicitly for all the triples in all named graphs.
+	- Most triple stores will give all accessible data with `SELECT * {?s ?p ?o}`, but some may give only the triples in the default graph. For those, ask explicitly for all the triples in all named graphs.
 		- ```sparql
 		  SELECT ?g ?s ?p ?o
 		  WHERE

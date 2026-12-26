@@ -1,7 +1,8 @@
-- Find cases where argument1 contains argument2. The output is `true` or `false`.
+- Finds cases where argument1 contains argument2. The output is `true` or `false`.
 - ```sparql
   xsd:boolean  CONTAINS (string literal argument1, string literal argument2)
   ```
+- Corresponds to the XPath [fn:contains](https://www.w3.org/TR/xpath-functions-31/#func-contains).
 - [[Example]]
 	- Here's [the example for REGEX](((61fd3a3d-81b5-448d-a76f-d1b0008b7476))) modified to use CONTAINS (Note: the two queries are not equivalent)
 	- ```sparql
@@ -25,3 +26,7 @@
 	  
 	  ```
 	  #Query #CONTAINS #FILTER #LANG
+- #+BEGIN_CAUTION
+  CONTAINS is case sensitive. 
+  #+END_CAUTION
+-
